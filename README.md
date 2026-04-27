@@ -1,0 +1,1 @@
+A web-based Smart Billing System that enables users to scan products, generate bills automatically, and complete checkout without waiting in queues. This project focuses on improving billing efficiency, reducing manual errors, and enhancing the retail experience through automation.
